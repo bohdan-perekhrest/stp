@@ -14,4 +14,4 @@ stp [FILE]
 ```
 
 If FILE is omitted or equals -, stdin will be read. Produce image slides by prepending a @ in front of the filename as a
-single paragraph. Lines starting with # will be ignored. A \\` at the beginning of the line escapes @ and #`.
+single paragraph. Lines starting with # will be ignored. A \\ at the beginning of the line escapes @ and #.
